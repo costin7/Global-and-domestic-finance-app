@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30 16:36（北京时间）",
+    "generatedAt": "2026-11-30 17:10（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -63,22 +63,22 @@
       },
       {
         "label": "COMEX黄金",
-        "value": "$3,679",
+        "value": "$3,680",
         "delta": "-15.0%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "布伦特原油",
-        "value": "$91.57",
-        "delta": "+50.7%",
+        "value": "$91.51",
+        "delta": "+50.6%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "比特币",
-        "value": "$59,440",
-        "delta": "-33.0%",
+        "value": "$59,287",
+        "delta": "-33.2%",
         "deltaLabel": "年内",
         "dir": "down"
       }
@@ -256,7 +256,7 @@
       },
       {
         "label": "美元兑人民币",
-        "value": "6.6518",
+        "value": "6.6515",
         "delta": "-4.9%",
         "deltaLabel": "人民币年内升值",
         "dir": "down"
@@ -409,7 +409,7 @@
       },
       {
         "label": "COMEX黄金",
-        "value": -15.03,
+        "value": -15.0,
         "note": "截至2026-11-30"
       },
       {
