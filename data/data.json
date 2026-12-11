@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11 23:17（北京时间）",
+    "generatedAt": "2026-12-11 23:54（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -28,29 +28,29 @@
     "kpis": [
       {
         "label": "标普500",
-        "value": "7,046.23",
-        "delta": "+2.7%",
+        "value": "7,084.67",
+        "delta": "+3.3%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "纳斯达克综合",
-        "value": "23,362.88",
-        "delta": "+0.6%",
+        "value": "23,540.47",
+        "delta": "+1.3%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "道琼斯",
-        "value": "49,205.38",
-        "delta": "+1.7%",
+        "value": "49,356.82",
+        "delta": "+2.0%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "10Y美债收益率",
-        "value": "4.87%",
-        "delta": "+68bp",
+        "value": "4.86%",
+        "delta": "+67bp",
         "deltaLabel": "年内",
         "dir": "up"
       },
@@ -63,22 +63,22 @@
       },
       {
         "label": "COMEX黄金",
-        "value": "$3,716",
-        "delta": "-14.2%",
+        "value": "$3,718",
+        "delta": "-14.1%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "布伦特原油",
-        "value": "$82.05",
-        "delta": "+35.1%",
+        "value": "$82.87",
+        "delta": "+36.4%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "比特币",
-        "value": "$45,805",
-        "delta": "-48.4%",
+        "value": "$46,821",
+        "delta": "-47.2%",
         "deltaLabel": "年内",
         "dir": "down"
       }
@@ -256,7 +256,7 @@
       },
       {
         "label": "美元兑人民币",
-        "value": "6.6706",
+        "value": "6.6709",
         "delta": "-4.7%",
         "deltaLabel": "人民币年内升值",
         "dir": "down"
@@ -384,12 +384,12 @@
       },
       {
         "label": "标普500",
-        "value": 2.74,
+        "value": 3.3,
         "note": "截至2026-12-11"
       },
       {
         "label": "纳斯达克综合",
-        "value": 0.55,
+        "value": 1.31,
         "note": "截至2026-12-11"
       },
       {
@@ -404,7 +404,7 @@
       },
       {
         "label": "COMEX黄金",
-        "value": -14.16,
+        "value": -14.11,
         "note": "截至2026-12-11"
       },
       {
