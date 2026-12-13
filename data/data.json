@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13 21:33（北京时间）",
+    "generatedAt": "2026-12-13 21:57（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -77,8 +77,8 @@
       },
       {
         "label": "比特币",
-        "value": "$47,733",
-        "delta": "-46.2%",
+        "value": "$47,857",
+        "delta": "-46.1%",
         "deltaLabel": "年内",
         "dir": "down"
       }
