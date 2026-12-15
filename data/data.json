@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16 03:37（北京时间）",
+    "generatedAt": "2026-12-16 03:53（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -28,28 +28,28 @@
     "kpis": [
       {
         "label": "标普500",
-        "value": "6,945.1",
-        "delta": "+1.3%",
+        "value": "6,940.57",
+        "delta": "+1.2%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "纳斯达克综合",
-        "value": "23,314.67",
+        "value": "23,296.84",
         "delta": "+0.3%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "道琼斯",
-        "value": "47,934.32",
+        "value": "47,928.7",
         "delta": "-0.9%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "10Y美债收益率",
-        "value": "4.84%",
+        "value": "4.83%",
         "delta": "+65bp",
         "deltaLabel": "年内",
         "dir": "up"
@@ -63,21 +63,21 @@
       },
       {
         "label": "COMEX黄金",
-        "value": "$3,736",
+        "value": "$3,737",
         "delta": "-13.7%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "布伦特原油",
-        "value": "$81.93",
-        "delta": "+34.9%",
+        "value": "$81.71",
+        "delta": "+34.5%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "比特币",
-        "value": "$45,477",
+        "value": "$45,415",
         "delta": "-48.8%",
         "deltaLabel": "年内",
         "dir": "down"
@@ -389,12 +389,12 @@
       },
       {
         "label": "标普500",
-        "value": 1.26,
+        "value": 1.2,
         "note": "截至2026-12-15"
       },
       {
         "label": "纳斯达克综合",
-        "value": 0.34,
+        "value": 0.26,
         "note": "截至2026-12-15"
       },
       {
@@ -404,7 +404,7 @@
       },
       {
         "label": "COMEX黄金",
-        "value": -13.7,
+        "value": -13.69,
         "note": "截至2026-12-15"
       },
       {
