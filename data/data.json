@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16 03:53（北京时间）",
+    "generatedAt": "2026-12-16 19:47（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -28,57 +28,57 @@
     "kpis": [
       {
         "label": "标普500",
-        "value": "6,940.57",
-        "delta": "+1.2%",
+        "value": "6,984.58",
+        "delta": "+1.8%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "纳斯达克综合",
-        "value": "23,296.84",
+        "value": "23,308.75",
         "delta": "+0.3%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "道琼斯",
-        "value": "47,928.7",
-        "delta": "-0.9%",
+        "value": "48,499.55",
+        "delta": "+0.2%",
         "deltaLabel": "年内",
-        "dir": "down"
+        "dir": "up"
       },
       {
         "label": "10Y美债收益率",
-        "value": "4.83%",
-        "delta": "+65bp",
+        "value": "4.86%",
+        "delta": "+67bp",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "美元指数 DXY",
-        "value": "105.7",
-        "delta": "+7.4%",
+        "value": "106.3",
+        "delta": "+8.0%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "COMEX黄金",
-        "value": "$3,737",
-        "delta": "-13.7%",
+        "value": "$3,680",
+        "delta": "-15.0%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "布伦特原油",
-        "value": "$81.71",
-        "delta": "+34.5%",
+        "value": "$82.72",
+        "delta": "+36.2%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "比特币",
-        "value": "$45,415",
-        "delta": "-48.8%",
+        "value": "$43,886",
+        "delta": "-50.5%",
         "deltaLabel": "年内",
         "dir": "down"
       }
@@ -200,8 +200,8 @@
     "kpis": [
       {
         "label": "上证指数",
-        "value": "3,632.59",
-        "delta": "-9.7%",
+        "value": "3,622.14",
+        "delta": "-10.0%",
         "deltaLabel": "年内",
         "dir": "down"
       },
@@ -228,15 +228,15 @@
       },
       {
         "label": "恒生指数",
-        "value": "22,332.37",
-        "delta": "-15.2%",
+        "value": "21,956.81",
+        "delta": "-16.6%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "恒生科技",
-        "value": "3.63",
-        "delta": "-36.5%",
+        "value": "3.56",
+        "delta": "-37.8%",
         "deltaLabel": "年内",
         "dir": "down"
       },
@@ -256,7 +256,7 @@
       },
       {
         "label": "美元兑人民币",
-        "value": "6.6999",
+        "value": "6.7009",
         "delta": "-4.2%",
         "deltaLabel": "人民币年内升值",
         "dir": "down"
@@ -379,43 +379,43 @@
     "assetYTD": [
       {
         "label": "日经225",
-        "value": 13.22,
-        "note": "截至2026-12-13"
+        "value": 11.96,
+        "note": "截至2026-12-15"
       },
       {
         "label": "红利类(515080代理)",
-        "value": 2.32,
-        "note": "截至2026-12-14"
+        "value": 1.93,
+        "note": "截至2026-12-16"
       },
       {
         "label": "标普500",
-        "value": 1.2,
-        "note": "截至2026-12-15"
+        "value": 1.84,
+        "note": "截至2026-12-14"
       },
       {
         "label": "纳斯达克综合",
-        "value": 0.26,
-        "note": "截至2026-12-15"
+        "value": 0.31,
+        "note": "截至2026-12-14"
       },
       {
         "label": "上证指数",
-        "value": -9.71,
-        "note": "截至2026-12-14"
+        "value": -9.97,
+        "note": "截至2026-12-16"
       },
       {
         "label": "COMEX黄金",
-        "value": -13.69,
-        "note": "截至2026-12-15"
+        "value": -15.0,
+        "note": "截至2026-12-16"
       },
       {
         "label": "恒生指数",
-        "value": -15.21,
-        "note": "截至2026-12-14"
+        "value": -16.64,
+        "note": "截至2026-12-16"
       },
       {
         "label": "恒生科技",
-        "value": -36.54,
-        "note": "截至2026-12-14"
+        "value": -37.83,
+        "note": "截至2026-12-16"
       }
     ],
     "chinaMacro": {
