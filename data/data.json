@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22 14:49（北京时间）",
+    "generatedAt": "2026-12-22 15:07（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -63,21 +63,21 @@
       },
       {
         "label": "COMEX黄金",
-        "value": "$3,616",
-        "delta": "-16.5%",
+        "value": "$3,612",
+        "delta": "-16.6%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "布伦特原油",
-        "value": "$88.28",
-        "delta": "+45.3%",
+        "value": "$88.55",
+        "delta": "+45.8%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "比特币",
-        "value": "$44,706",
+        "value": "$44,714",
         "delta": "-49.6%",
         "deltaLabel": "年内",
         "dir": "down"
@@ -200,7 +200,7 @@
     "kpis": [
       {
         "label": "上证指数",
-        "value": "3,601.51",
+        "value": "3,599.97",
         "delta": "-10.5%",
         "deltaLabel": "年内",
         "dir": "down"
@@ -228,15 +228,15 @@
       },
       {
         "label": "恒生指数",
-        "value": "22,255.18",
-        "delta": "-15.5%",
+        "value": "22,225.28",
+        "delta": "-15.6%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "恒生科技",
-        "value": "3.57",
-        "delta": "-37.7%",
+        "value": "3.56",
+        "delta": "-37.8%",
         "deltaLabel": "年内",
         "dir": "down"
       },
@@ -256,7 +256,7 @@
       },
       {
         "label": "美元兑人民币",
-        "value": "6.7083",
+        "value": "6.7089",
         "delta": "-4.1%",
         "deltaLabel": "人民币年内升值",
         "dir": "down"
@@ -394,27 +394,27 @@
       },
       {
         "label": "红利类(515080代理)",
-        "value": 0.26,
+        "value": 0.39,
         "note": "截至2026-12-22"
       },
       {
         "label": "上证指数",
-        "value": -10.49,
+        "value": -10.52,
         "note": "截至2026-12-22"
       },
       {
         "label": "恒生指数",
-        "value": -15.5,
+        "value": -15.62,
         "note": "截至2026-12-22"
       },
       {
         "label": "COMEX黄金",
-        "value": -16.49,
+        "value": -16.57,
         "note": "截至2026-12-22"
       },
       {
         "label": "恒生科技",
-        "value": -37.66,
+        "value": -37.8,
         "note": "截至2026-12-22"
       }
     ],
