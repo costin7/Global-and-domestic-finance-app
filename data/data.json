@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24 14:18（北京时间）",
+    "generatedAt": "2026-12-24 14:52（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -56,29 +56,29 @@
       },
       {
         "label": "美元指数 DXY",
-        "value": "106.2",
-        "delta": "+7.9%",
+        "value": "106.3",
+        "delta": "+8.0%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "COMEX黄金",
-        "value": "$3,664",
-        "delta": "-15.4%",
+        "value": "$3,672",
+        "delta": "-15.2%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "布伦特原油",
-        "value": "$87.48",
-        "delta": "+44.0%",
+        "value": "$87.64",
+        "delta": "+44.3%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "比特币",
-        "value": "$47,853",
-        "delta": "-46.1%",
+        "value": "$47,568",
+        "delta": "-46.4%",
         "deltaLabel": "年内",
         "dir": "down"
       }
@@ -200,8 +200,8 @@
     "kpis": [
       {
         "label": "上证指数",
-        "value": "3,575.25",
-        "delta": "-11.1%",
+        "value": "3,581.66",
+        "delta": "-11.0%",
         "deltaLabel": "年内",
         "dir": "down"
       },
@@ -256,7 +256,7 @@
       },
       {
         "label": "美元兑人民币",
-        "value": "6.6805",
+        "value": "6.6814",
         "delta": "-4.5%",
         "deltaLabel": "人民币年内升值",
         "dir": "down"
@@ -379,7 +379,7 @@
     "assetYTD": [
       {
         "label": "日经225",
-        "value": 16.97,
+        "value": 16.94,
         "note": "截至2026-12-23"
       },
       {
@@ -394,12 +394,12 @@
       },
       {
         "label": "红利类(515080代理)",
-        "value": 0.32,
+        "value": 0.39,
         "note": "截至2026-12-24"
       },
       {
         "label": "上证指数",
-        "value": -11.14,
+        "value": -10.98,
         "note": "截至2026-12-24"
       },
       {
@@ -409,7 +409,7 @@
       },
       {
         "label": "COMEX黄金",
-        "value": -15.36,
+        "value": -15.2,
         "note": "截至2026-12-24"
       },
       {
