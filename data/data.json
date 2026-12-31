@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31 14:39（北京时间）",
+    "generatedAt": "2026-12-31 15:30（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -56,28 +56,28 @@
       },
       {
         "label": "美元指数 DXY",
-        "value": "107",
-        "delta": "+8.7%",
+        "value": "107.1",
+        "delta": "+8.8%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "COMEX黄金",
-        "value": "$3,576",
-        "delta": "-17.4%",
+        "value": "$3,581",
+        "delta": "-17.3%",
         "deltaLabel": "年内",
         "dir": "down"
       },
       {
         "label": "布伦特原油",
-        "value": "$87.54",
-        "delta": "+44.1%",
+        "value": "$87.86",
+        "delta": "+44.6%",
         "deltaLabel": "年内",
         "dir": "up"
       },
       {
         "label": "比特币",
-        "value": "$51,132",
+        "value": "$51,074",
         "delta": "-42.4%",
         "deltaLabel": "年内",
         "dir": "down"
@@ -200,8 +200,8 @@
     "kpis": [
       {
         "label": "上证指数",
-        "value": "3,615.36",
-        "delta": "-10.1%",
+        "value": "3,610.97",
+        "delta": "-10.2%",
         "deltaLabel": "年内",
         "dir": "down"
       },
@@ -256,7 +256,7 @@
       },
       {
         "label": "美元兑人民币",
-        "value": "6.6649",
+        "value": "6.6666",
         "delta": "-4.7%",
         "deltaLabel": "人民币年内升值",
         "dir": "down"
@@ -394,12 +394,12 @@
       },
       {
         "label": "红利类(515080代理)",
-        "value": 2.06,
+        "value": 1.8,
         "note": "截至2026-12-31"
       },
       {
         "label": "上证指数",
-        "value": -10.14,
+        "value": -10.25,
         "note": "截至2026-12-31"
       },
       {
@@ -409,7 +409,7 @@
       },
       {
         "label": "COMEX黄金",
-        "value": -17.4,
+        "value": -17.28,
         "note": "截至2026-12-31"
       },
       {
