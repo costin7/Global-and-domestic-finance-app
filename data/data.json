@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02 14:38（北京时间）",
+    "generatedAt": "2027-01-02 15:18（北京时间）",
     "riskProfile": "平衡型",
     "scope": "国内 + 海外",
     "newsWindow": "近 30 天焦点",
@@ -77,10 +77,10 @@
       },
       {
         "label": "比特币",
-        "value": "$46,903",
-        "delta": "+0.0%",
+        "value": "$46,931",
+        "delta": "-0.9%",
         "deltaLabel": "年内",
-        "dir": "flat"
+        "dir": "down"
       }
     ],
     "news": [
